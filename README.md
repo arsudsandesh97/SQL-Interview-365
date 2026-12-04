@@ -44,11 +44,12 @@ This repository is powered by a **GitHub Actions** cron job that runs daily at `
 
 ## 📊 Daily Dashboard
 
-**Total Questions Generated**: 168
-**Last Updated**: December 03, 2026
+**Total Questions Generated**: 169
+**Last Updated**: December 04, 2026
 
 ### 🆕 Most Recent Questions
 
+- 📝 [Day 169 - SQL Challenge](questions/day-169.md)
 - 📝 [Day 168 - SQL Challenge](questions/day-168.md)
 - 📝 [Day 167 - SQL Challenge](questions/day-167.md)
 - 📝 [Day 166 - SQL Challenge](questions/day-166.md)
@@ -58,7 +59,6 @@ This repository is powered by a **GitHub Actions** cron job that runs daily at `
 - 📝 [Day 162 - SQL Challenge](questions/day-162.md)
 - 📝 [Day 161 - SQL Challenge](questions/day-161.md)
 - 📝 [Day 160 - SQL Challenge](questions/day-160.md)
-- 📝 [Day 159 - SQL Challenge](questions/day-159.md)
 
 ---
 
